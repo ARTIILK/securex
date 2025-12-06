@@ -1,0 +1,9 @@
+```
+# Debian packaging artifacts
+securex_project/DEBIAN/
+securex_project/debian/
+securex_project/*.deb
+
+# Build artifacts
+*.deb
+```
