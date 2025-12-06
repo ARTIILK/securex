@@ -1,0 +1,20 @@
+Source: securex
+Section: utils
+Priority: optional
+Maintainer: SecureX Maintainers <maintainer@example.com>
+Build-Depends: debhelper (>= 9)
+Standards-Version: 3.9.8
+
+Package: securex
+Architecture: all
+Depends: ${shlibs:Depends}, ${misc:Depends}, fscrypt, oathtool
+Description: Encrypted TOTP-protected vault CLI tool
+ SecureX is a command-line tool that provides an encrypted vault protected by 
+ Time-based One-Time Password (TOTP) authentication. Files are stored encrypted 
+ and can only be accessed through the CLI after successful TOTP verification.
+ .
+ - TOTP-based authentication for all access
+ - Uses fscrypt for file encryption
+ - Vault remains locked when not in use
+ - Only accessible through the securex CLI
+ - Automatic cleanup of accessed files after specified time

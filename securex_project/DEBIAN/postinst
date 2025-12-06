@@ -1,0 +1,22 @@
+#!/bin/bash
+set -e
+
+# Create user directories if they don't exist
+if [ "$1" = "configure" ]; then
+    # Create default directories with proper permissions
+    if [ ! -d "$HOME/.securex_vault" ]; then
+        mkdir -p "$HOME/.securex_vault"
+    fi
+    
+    if [ ! -d "$HOME/.securex_access" ]; then
+        mkdir -p "$HOME/.securex_access"
+    fi
+    
+    # Ensure proper permissions
+    chmod 700 "$HOME/.securex_vault" 2>/dev/null || true
+    chmod 700 "$HOME/.securex_access" 2>/dev/null || true
+fi
+
+#DEBHELPER#
+
+exit 0
