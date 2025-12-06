@@ -1,0 +1,12 @@
+#!/bin/bash
+set -e
+
+# Remove the securex command from PATH during package removal
+if [ "$1" = "remove" ]; then
+    # Clean up any temporary files but preserve user data
+    rm -f /tmp/securex.log
+fi
+
+#DEBHELPER#
+
+exit 0

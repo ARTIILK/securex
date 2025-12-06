@@ -1,0 +1,2 @@
+# No Python dependencies required for this bash-based tool
+# The tool depends on system packages: fscrypt and oathtool

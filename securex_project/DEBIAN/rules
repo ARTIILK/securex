@@ -1,0 +1,9 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	# No build needed, just install files directly
+	install -d $(CURDIR)/debian/securex/usr/bin
+	install -m 755 usr/bin/securex $(CURDIR)/debian/securex/usr/bin/
